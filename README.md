@@ -1,7 +1,5 @@
 Assignment 
 
-Deep Learning 
-
 **Assignment: Implementing a CNN from Scratch** Using TensorFlow/Keras and the MNIST Dataset 
 
 **Course:** Deep Learning **Assignment:** CNN for Handwritten Digit Classification **Total Marks:** 20 **Deadline:** 6 Dec 2026 
