@@ -16,19 +16,19 @@ The objective is to understand the architecture of CNNs, the role of convolution
 
 By completing this assignment, students should be able to: 
 
--  Understand the architecture of a CNN. 
+-   Understand the architecture of a CNN. 
 
--  Implement convolutional layers using TensorFlow/Keras. 
+-   Implement convolutional layers using TensorFlow/Keras. 
 
--  Understand the role of filters, kernels, activation functions, and pooling. 
+-   Understand the role of filters, kernels, activation functions, and pooling. 
 
--  Build a CNN with multiple convolutional and pooling layers. 
+-   Build a CNN with multiple convolutional and pooling layers. 
 
--  Train a CNN on the MNIST dataset. 
+-   Train a CNN on the MNIST dataset. 
 
--  Evaluate a CNN using classification metrics. 
+-   Evaluate a CNN using classification metrics. 
 
--  Analyze the effect of CNN depth on handwritten digit classification. 
+-   Analyze the effect of CNN depth on handwritten digit classification. 
 
 # **3 Problem Statement** 
 
@@ -36,11 +36,11 @@ Develop a CNN-based classification system that recognizes handwritten digits (0�
 
 Your model must be implemented using TensorFlow Keras and must contain: 
 
--  **6 Convolutional (Conv2D) layers** 
+-   **6 Convolutional (Conv2D) layers** 
 
--  **4 MaxPooling2D layers** 
+-   **4 MaxPooling2D layers** 
 
--  At least one fully connected (Dense) layer 
+-   At least one fully connected (Dense) layer 
 
 1 
 
@@ -48,7 +48,7 @@ Assignment
 
 Deep Learning 
 
--  An output layer containing 10 neurons 
+-   An output layer containing 10 neurons 
 
 The model should be trained to classify handwritten digits into one of the ten classes: 0, 1, 2, . . . , 9. 
 
@@ -56,15 +56,15 @@ The model should be trained to classify handwritten digits into one of the ten c
 
 Use the **MNIST Handwritten Digits Dataset** , available directly through TensorFlow/Keras. The dataset contains: 
 
--  60,000 training images 
+-   60,000 training images 
 
--  10,000 testing images 
+-   10,000 testing images 
 
--  Image size: 28 _×_ 28 pixels 
+-   Image size: 28 _×_ 28 pixels 
 
--  Single-channel grayscale images 
+-   Single-channel grayscale images 
 
--  10 classes representing digits from 0 to 9 
+-   10 classes representing digits from 0 to 9 
 
 Students must load the dataset directly using TensorFlow/Keras. 
 
@@ -142,17 +142,17 @@ Students should explain why normalization and reshaping are necessary for CNN tr
 
 Implement the CNN using TensorFlow Keras. Students must: 
 
--  Implement all six Conv2D layers. 
+-   Implement all six Conv2D layers. 
 
--  Implement all four MaxPooling2D layers. 
+-   Implement all four MaxPooling2D layers. 
 
--  Use ReLU activation in convolutional layers. 
+-   Use ReLU activation in convolutional layers. 
 
--  Implement a Flatten layer. 
+-   Implement a Flatten layer. 
 
--  Implement at least one Dense hidden layer. 
+-   Implement at least one Dense hidden layer. 
 
--  Implement a Softmax output layer with 10 neurons. 
+-   Implement a Softmax output layer with 10 neurons. 
 
 **Restriction:** Students are not allowed to use pretrained models, transfer learning, or ready-made CNN architectures such as VGG, ResNet, or MobileNet. 
 
@@ -166,11 +166,11 @@ Deep Learning
 
 Compile the CNN using an appropriate optimizer, loss function, and evaluation metric: 
 
--  **Optimizer:** Adam 
+-   **Optimizer:** Adam 
 
--  **Loss Function:** Sparse Categorical Crossentropy 
+-   **Loss Function:** Sparse Categorical Crossentropy 
 
--  **Evaluation Metric:** Accuracy 
+-   **Evaluation Metric:** Accuracy 
 
 Students must explain why Sparse Categorical Crossentropy is appropriate for this problem. 
 
@@ -178,37 +178,37 @@ Students must explain why Sparse Categorical Crossentropy is appropriate for thi
 
 Train the model using the training dataset. Students should: 
 
--  Train for at least 10 epochs. 
+-   Train for at least 10 epochs. 
 
--  Use a batch size of 32 or 64. 
+-   Use a batch size of 32 or 64. 
 
--  Use a validation split of 10% or 20%. 
+-   Use a validation split of 10% or 20%. 
 
--  Record training and validation accuracy. 
+-   Record training and validation accuracy. 
 
--  Record training and validation loss. 
+-   Record training and validation loss. 
 
 Students should experiment with at least one different hyperparameter, such as: 
 
--  Batch size 
+-   Batch size 
 
--  Number of epochs 
+-   Number of epochs 
 
--  Learning rate 
+-   Learning rate 
 
--  Number of filters 
+-   Number of filters 
 
 ## **Task 6: Evaluate the Model** 
 
 Evaluate the trained model using the test dataset. Students must report: 
 
--  Test accuracy 
+-   Test accuracy 
 
--  Test loss 
+-   Test loss 
 
--  Confusion matrix 
+-   Confusion matrix 
 
--  Classification report, including precision, recall, and F1-score 
+-   Classification report, including precision, recall, and F1-score 
 
 Students must identify which digits the model classifies most accurately and which digits result in the most misclassifications. 
 
@@ -232,13 +232,13 @@ Students must interpret the graphs and explain whether their model demonstrates 
 
 Select at least 10 images from the test dataset and display: 
 
--  The input image 
+-   The input image 
 
--  Actual digit 
+-   Actual digit 
 
--  Predicted digit 
+-   Predicted digit 
 
--  Whether the prediction is correct or incorrect 
+-   Whether the prediction is correct or incorrect 
 
 Students must demonstrate that the model can classify handwritten digits successfully. 
 
@@ -276,11 +276,11 @@ Students are encouraged to organize their code into the following sections:
 
 Students must submit: 
 
--  Python source code ( `.py` ) or Jupyter Notebook ( `.ipynb` ). 
+-   Python source code ( `.py` ) or Jupyter Notebook ( `.ipynb` ). 
 
--  CNN model summary. 
+-   CNN model summary. 
 
--  Training and validation accuracy/loss graphs. 
+-   Training and validation accuracy/loss graphs. 
 
 5 
 
@@ -288,13 +288,13 @@ Assignment
 
 Deep Learning 
 
--  Confusion matrix. 
+-   Confusion matrix. 
 
--  Classification report. 
+-   Classification report. 
 
--  Results of prediction on at least 10 test images. 
+-   Results of prediction on at least 10 test images. 
 
--  Assignment report in PDF format. 
+-   Assignment report in PDF format. 
 
 ## **Report Structure** 
 
@@ -346,31 +346,31 @@ Deep Learning
 
 Students may attempt the following additional experiments: 
 
--  Compare two CNN architectures with different numbers of filters. 
+-   Compare two CNN architectures with different numbers of filters. 
 
--  Investigate the impact of Dropout on model performance. 
+-   Investigate the impact of Dropout on model performance. 
 
--  Compare Adam with SGD. 
+-   Compare Adam with SGD. 
 
--  Investigate the impact of removing one MaxPooling layer. 
+-   Investigate the impact of removing one MaxPooling layer. 
 
--  Save the trained model and load it to predict new handwritten digits. 
+-   Save the trained model and load it to predict new handwritten digits. 
 
    - Students should report the results of their experiments and explain their observations. 
 
 # **11 Assignment Instructions** 
 
--  Implement the CNN architecture yourself using TensorFlow/Keras. 
+-   Implement the CNN architecture yourself using TensorFlow/Keras. 
 
--  Do not copy a complete CNN implementation from online sources. 
+-   Do not copy a complete CNN implementation from online sources. 
 
--  You may consult TensorFlow/Keras documentation for individual layer usage. 
+-   You may consult TensorFlow/Keras documentation for individual layer usage. 
 
--  Clearly explain the architecture and the purpose of each major component. 
+-   Clearly explain the architecture and the purpose of each major component. 
 
--  Submit your work before the deadline announced by the instructor. 
+-   Submit your work before the deadline announced by the instructor. 
 
--  Be prepared to demonstrate your implementation and explain your code during evaluation. 
+-   Be prepared to demonstrate your implementation and explain your code during evaluation. 
 
 **Build, Train, Experiment, and Analyze!** 
 
